@@ -57,27 +57,35 @@ para que yo lo recoja.
 </html>
 
 
-4. Carta
+**4. Carta**
 
 <!DOCTYPE html>
 <html>
 <head>
-<meta charset="utf-8">
-<meta name="author" content="Dr. Eleanor Gaye">
 <title>Awesome science application correspondance</title>
 <style>
-body {max-width: 800px;
-margin: 0 auto;}
+body {
+max-width: 800px
+margin: 0 auto;
+}
 
 .sender-column {text-align: right;}
 
-h1 {font-size: 1.5em;}
+h1 {
+font-size: 1.5em;
+}
 
-h2 {font-size: 1.3em;}
+h2 {
+font-size: 1.3em;
+}
 
-p,ul,ol,dl,address {font-size: 1.1em;}
+p,ul,ol,dl,address {
+font-size: 1.1em;
+}
 
-p, li, dd, dt, address {line-height: 1.5}
+p, li, dd, dt, address {
+line-height: 1.5
+}
 </style>
 </head>
 	
@@ -124,6 +132,7 @@ UK
 <h2>Subjects of study</h2>
 
 <p>At the Awesome Science Faculty, we have a pretty open-minded research facility — as long as the subjects fall somewhere in the realm of science and technology. You seem like an intelligent, dedicated researcher, and just the kind of person we'd like to have on our team. Saying that, of the ideas you submitted we were most intrigued by are as follows, in order of priority:</p>
+
 <ol>
 <li>Turning H2O into wine, and the health benefits of Resveratrol (C14H12O3.)</li>
 <li>Measuring the effect on performance of funk bassplayers at temperatures exceeding 30°C (86°F), when the audience size exponentially increases (effect of 3 × 103 increasing to 3 × 104.)</li>
@@ -160,7 +169,7 @@ UK
 </html>
 
 
-5. Formulario
+**5. Formulario**
 
 <!DOCTYPE html>
 <html>
